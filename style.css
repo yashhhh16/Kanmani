@@ -1,0 +1,91 @@
+
+
+body {
+    margin: 0;
+    font-family: 'Short Stack', cursive;
+    background: linear-gradient(135deg, #cceeff, #ffd6f6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+.container {
+    width: 100%;
+}
+
+.bear {
+    width: 180px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+button {
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* YES BUTTON */
+#yesBtn {
+    background: #28a745;
+    color: white;
+    font-size: 20px;
+    padding: 15px 30px;
+}
+
+/* NO BUTTON */
+#noBtn {
+    background: #ff4d6d;
+    color: white;
+    font-size: 20px;
+    padding: 15px 30px;
+}
+
+/* POPUP */
+.popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-box {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 300px;
+}
+
+#count {
+    font-size: 60px;
+    color: #ff4d6d;
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+.love-sticker {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 180px;
+    z-index: 10;
+    opacity: 0.9;
+}
